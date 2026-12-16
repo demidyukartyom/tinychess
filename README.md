@@ -5,6 +5,8 @@ Implemented:
 - FEN convert to tinyboard
 
 TODO: 
+- Define tinyboard
+- Intermediate variant?
 - Move generator
 - State transition 
 - Board generator

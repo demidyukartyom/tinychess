@@ -1,7 +1,11 @@
 from tinyboard import tinyboard
 
-
 # funcs to reformat to tinyboard
+
+# probably should call it convertion to intermediate variant
+# (which i should define)
+# and make real compression next stage so i wouldnt refactor
+# Many-To-Many variants of other formats to compressed variants
 
 
 def raw(id):
